@@ -4903,7 +4903,7 @@
 				cpus = "0-3,6";
 				boost_cpus = "6";
 				cal-id = <ACPM_DVFS_CPUCL2>;
-				max_freq = <2730000>;
+				max_freq = <2912000>;
 				change_latency = <30>;
 				enabled = <1>;
 			};

@@ -40,7 +40,7 @@ jobs:
       - name: Update submodules
         run: |
           git submodule update --init --recursive
-          git submodule update --remote
+          
       - name: Build for d1
         run: (sudo apt-get install -y libxml2 || sudo apt-get install -y libxml2-16 || true) && LIBXML=$(find /usr/lib /lib -name libxml2.so.* 2>/dev/null | head -n 1) && sudo ln -sf $LIBXML /usr/lib/x86_64-linux-gnu/libxml2.so.2 && sudo ldconfig && ./workflows.sh -m d1 -k Y -r N
       - name: Upload artifact
@@ -60,7 +60,7 @@ jobs:
       - name: Update submodules
         run: |
           git submodule update --init --recursive
-          git submodule update --remote
+          
       - name: Build for d1xks
         run: (sudo apt-get install -y libxml2 || sudo apt-get install -y libxml2-16 || true) && LIBXML=$(find /usr/lib /lib -name libxml2.so.* 2>/dev/null | head -n 1) && sudo ln -sf $LIBXML /usr/lib/x86_64-linux-gnu/libxml2.so.2 && sudo ldconfig && ./workflows.sh -m d1xks -k Y -r N
       - name: Upload artifact
@@ -101,7 +101,7 @@ jobs:
       - name: Update submodules
         run: |
           git submodule update --init --recursive
-          git submodule update --remote
+          
       - name: Build for d2x
         run: (sudo apt-get install -y libxml2 || sudo apt-get install -y libxml2-16 || true) && LIBXML=$(find /usr/lib /lib -name libxml2.so.* 2>/dev/null | head -n 1) && sudo ln -sf $LIBXML /usr/lib/x86_64-linux-gnu/libxml2.so.2 && sudo ldconfig && ./workflows.sh -m d2x -k Y -r N
       - name: Upload artifact
@@ -121,7 +121,7 @@ jobs:
       - name: Update submodules
         run: |
           git submodule update --init --recursive
-          git submodule update --remote
+          
       - name: Build for d2xks
         run: (sudo apt-get install -y libxml2 || sudo apt-get install -y libxml2-16 || true) && LIBXML=$(find /usr/lib /lib -name libxml2.so.* 2>/dev/null | head -n 1) && sudo ln -sf $LIBXML /usr/lib/x86_64-linux-gnu/libxml2.so.2 && sudo ldconfig && ./workflows.sh -m d2xks -k Y -r N
       - name: Upload artifact
