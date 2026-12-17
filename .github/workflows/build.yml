@@ -77,7 +77,7 @@ jobs:
       - uses: actions/checkout@v4
         with:
           submodules: 'recursive'
-          token: ${{ secrets.FCK_SUBMODULES }}
+          token: ${{ secrets.GITHUB_TOKEN }}
       - name: Update submodules
         run: |
           git submodule sync --recursive
