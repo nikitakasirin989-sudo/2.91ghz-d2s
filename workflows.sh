@@ -74,6 +74,8 @@ LLVM=1 \
 CROSS_COMPILE=aarch64-linux-gnu- \
 CROSS_COMPILE_COMPAT=arm-linux-gnueabi- \
 LLVM_IAS=1 \
+CROSS_COMPILE=aarch64-linux-gnu- \
+CROSS_COMPILE_COMPAT=arm-linux-gnueabi- \
 ARCH=arm64 \
 O=out
 "
