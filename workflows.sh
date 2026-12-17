@@ -69,7 +69,10 @@ if [ ! -f "$CLANG_DIR/bin/clang-18" ]; then
 fi
 
 MAKE_ARGS="
+CC=clang \
 LLVM=1 \
+CROSS_COMPILE=aarch64-linux-gnu- \
+CROSS_COMPILE_COMPAT=arm-linux-gnueabi- \
 LLVM_IAS=1 \
 ARCH=arm64 \
 O=out
