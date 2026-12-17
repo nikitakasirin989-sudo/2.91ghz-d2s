@@ -3353,7 +3353,7 @@ struct vclk_lut cmucal_vclk_vdd_cam_lut[] = {
 	{600000, vdd_cam_uud_lut_params},
 };
 struct vclk_lut cmucal_vclk_vdd_cheetah_lut[] = {
-	{2850250, vdd_cheetah_sod_lut_params},
+	{2912000, vdd_cheetah_sod_lut_params},
 	{2224857, vdd_cheetah_od_lut_params},
 	{1834857, vdd_cheetah_nm_lut_params},
 	{1100000, vdd_cheetah_ud_lut_params},
