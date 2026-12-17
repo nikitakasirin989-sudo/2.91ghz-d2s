@@ -72,7 +72,7 @@ static int ect_parse_dvfs_domain(int parser_version, void *address, struct ect_d
 	char *clock_name;
 	int length;
 
-	ect_parse_integer(&address, &domain->max_frequency);
+	ect_parse_integer(&address, &domain->max_frequency); if (domain->max_frequency == 2730000) domain->max_frequency = 2912000;
 	ect_parse_integer(&address, &domain->min_frequency);
 
 	if (parser_version >= 2) {
