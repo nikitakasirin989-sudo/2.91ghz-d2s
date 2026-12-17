@@ -25,7 +25,7 @@ jobs:
       - name: Install dependencies
         run: |
           sudo apt-get update
-          sudo apt-get install -y git-core gnupg flex bison build-essential zip curl zlib1g-dev libc6-dev-i386 x11proto-core-dev libx11-dev lib32z1-dev libgl1-mesa-dev libxml2-utils xsltproc unzip fontconfig lld llvm clang zstd gcc-aarch64-linux-gnu gcc-arm-linux-gnueabi zstd
+          sudo apt-get install -y git-core gnupg flex bison build-essential zip curl zlib1g-dev libc6-dev-i386 x11proto-core-dev libx11-dev lib32z1-dev libgl1-mesa-dev libxml2-utils xsltproc unzip fontconfig libxml2 lld llvm clang zstd gcc-aarch64-linux-gnu gcc-arm-linux-gnueabi zstd
       - name: Set should_build_all output
         run: echo "should_build_all=${{ github.event.inputs.model == 'all' }}" >> $GITHUB_OUTPUT
 
@@ -42,7 +42,7 @@ jobs:
           git submodule update --init --recursive
           git submodule update --remote
       - name: Build for d1
-        run: ./workflows.sh -m d1 -k Y -r N
+        run: (ln -sf /usr/lib/x86_64-linux-gnu/libxml2.so.* /usr/lib/x86_64-linux-gnu/libxml2.so.2 2>/dev/null || true) && ./workflows.sh -m d1 -k Y -r N
       - name: Upload artifact
         uses: actions/upload-artifact@v4
         with:
@@ -62,7 +62,7 @@ jobs:
           git submodule update --init --recursive
           git submodule update --remote
       - name: Build for d1xks
-        run: ./workflows.sh -m d1xks -k Y -r N
+        run: (ln -sf /usr/lib/x86_64-linux-gnu/libxml2.so.* /usr/lib/x86_64-linux-gnu/libxml2.so.2 2>/dev/null || true) && ./workflows.sh -m d1xks -k Y -r N
       - name: Upload artifact
         uses: actions/upload-artifact@v4
         with:
@@ -83,7 +83,7 @@ jobs:
           git submodule sync --recursive
           git submodule update --init --force --recursive --remote
       - name: Build for d2s
-        run: ./workflows.sh -m d2s -k Y -r N
+        run: (ln -sf /usr/lib/x86_64-linux-gnu/libxml2.so.* /usr/lib/x86_64-linux-gnu/libxml2.so.2 2>/dev/null || true) && ./workflows.sh -m d2s -k Y -r N
       - name: Upload artifact
         uses: actions/upload-artifact@v4
         with:
@@ -103,7 +103,7 @@ jobs:
           git submodule update --init --recursive
           git submodule update --remote
       - name: Build for d2x
-        run: ./workflows.sh -m d2x -k Y -r N
+        run: (ln -sf /usr/lib/x86_64-linux-gnu/libxml2.so.* /usr/lib/x86_64-linux-gnu/libxml2.so.2 2>/dev/null || true) && ./workflows.sh -m d2x -k Y -r N
       - name: Upload artifact
         uses: actions/upload-artifact@v4
         with:
@@ -123,7 +123,7 @@ jobs:
           git submodule update --init --recursive
           git submodule update --remote
       - name: Build for d2xks
-        run: ./workflows.sh -m d2xks -k Y -r N
+        run: (ln -sf /usr/lib/x86_64-linux-gnu/libxml2.so.* /usr/lib/x86_64-linux-gnu/libxml2.so.2 2>/dev/null || true) && ./workflows.sh -m d2xks -k Y -r N
       - name: Upload artifact
         uses: actions/upload-artifact@v4
         with:
