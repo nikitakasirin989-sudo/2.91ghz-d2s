@@ -42,7 +42,7 @@ jobs:
           git submodule update --init --recursive
           git submodule update --remote
       - name: Build for d1
-        run: (ln -sf /usr/lib/x86_64-linux-gnu/.so.* /usr/lib/x86_64-linux-gnu/.so.2 2>/dev/null || true) && ./workflows.sh -m d1 -k Y -r N
+        run: sudo ln -sf /usr/lib/x86_64-linux-gnu/libxml2.so.* /usr/lib/x86_64-linux-gnu/libxml2.so.2 && sudo ldconfig && ./workflows.sh -m d1 -k Y -r N
       - name: Upload artifact
         uses: actions/upload-artifact@v4
         with:
@@ -62,7 +62,7 @@ jobs:
           git submodule update --init --recursive
           git submodule update --remote
       - name: Build for d1xks
-        run: (ln -sf /usr/lib/x86_64-linux-gnu/.so.* /usr/lib/x86_64-linux-gnu/.so.2 2>/dev/null || true) && ./workflows.sh -m d1xks -k Y -r N
+        run: sudo ln -sf /usr/lib/x86_64-linux-gnu/libxml2.so.* /usr/lib/x86_64-linux-gnu/libxml2.so.2 && sudo ldconfig && ./workflows.sh -m d1xks -k Y -r N
       - name: Upload artifact
         uses: actions/upload-artifact@v4
         with:
@@ -83,7 +83,7 @@ jobs:
           git submodule sync --recursive
           git submodule update --init --force --recursive --remote
       - name: Build for d2s
-        run: (ln -sf /usr/lib/x86_64-linux-gnu/.so.* /usr/lib/x86_64-linux-gnu/.so.2 2>/dev/null || true) && ./workflows.sh -m d2s -k Y -r N
+        run: sudo ln -sf /usr/lib/x86_64-linux-gnu/libxml2.so.* /usr/lib/x86_64-linux-gnu/libxml2.so.2 && sudo ldconfig && ./workflows.sh -m d2s -k Y -r N
       - name: Upload artifact
         uses: actions/upload-artifact@v4
         with:
@@ -103,7 +103,7 @@ jobs:
           git submodule update --init --recursive
           git submodule update --remote
       - name: Build for d2x
-        run: (ln -sf /usr/lib/x86_64-linux-gnu/.so.* /usr/lib/x86_64-linux-gnu/.so.2 2>/dev/null || true) && ./workflows.sh -m d2x -k Y -r N
+        run: sudo ln -sf /usr/lib/x86_64-linux-gnu/libxml2.so.* /usr/lib/x86_64-linux-gnu/libxml2.so.2 && sudo ldconfig && ./workflows.sh -m d2x -k Y -r N
       - name: Upload artifact
         uses: actions/upload-artifact@v4
         with:
@@ -123,7 +123,7 @@ jobs:
           git submodule update --init --recursive
           git submodule update --remote
       - name: Build for d2xks
-        run: (ln -sf /usr/lib/x86_64-linux-gnu/.so.* /usr/lib/x86_64-linux-gnu/.so.2 2>/dev/null || true) && ./workflows.sh -m d2xks -k Y -r N
+        run: sudo ln -sf /usr/lib/x86_64-linux-gnu/libxml2.so.* /usr/lib/x86_64-linux-gnu/libxml2.so.2 && sudo ldconfig && ./workflows.sh -m d2xks -k Y -r N
       - name: Upload artifact
         uses: actions/upload-artifact@v4
         with:
