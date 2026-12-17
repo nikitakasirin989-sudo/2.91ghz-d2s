@@ -71,6 +71,12 @@ fi
 MAKE_ARGS="
 CC=clang \
 LLVM=1 \
+LD=ld.lld \
+AR=llvm-ar \
+NM=llvm-nm \
+OBJCOPY=llvm-objcopy \
+OBJDUMP=llvm-objdump \
+STRIP=llvm-strip \
 CROSS_COMPILE=aarch64-linux-gnu- \
 CROSS_COMPILE_COMPAT=arm-linux-gnueabi- \
 LLVM_IAS=1 \
