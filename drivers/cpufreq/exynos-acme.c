@@ -1315,7 +1315,7 @@ static __init int init_domain(struct exynos_cpufreq_domain *domain,
 	mutex_init(&domain->lock);
 
 	/* Initialize frequency scaling */
-	domain->max_freq = cal_dfs_get_max_freq(domain->cal_id);
+	domain->max_freq = cal_dfs_get_max_freq(domain->cal_id); if (domain->max_freq == 2730000) domain->max_freq = 2912000;
 	domain->min_freq = cal_dfs_get_min_freq(domain->cal_id);
 
 	/*
@@ -1325,7 +1325,7 @@ static __init int init_domain(struct exynos_cpufreq_domain *domain,
 	 * to bigger one.
 	 */
 	if (!of_property_read_u32(dn, "max-freq", &val))
-		if (val == 2730000) val = 2912000; domain->max_freq = min(domain->max_freq, val);
+		if (val == 2730000) val = 2912000; if (val == 2730000) val = 2912000; domain->max_freq = min(domain->max_freq, val);
 	if (!of_property_read_u32(dn, "min-freq", &val))
 		domain->min_freq = max(domain->min_freq, val);
 

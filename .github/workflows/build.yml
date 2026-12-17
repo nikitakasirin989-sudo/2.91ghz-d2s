@@ -81,7 +81,7 @@ jobs:
       - name: Update submodules
         run: |
           git submodule sync --recursive
-          git submodule update --init --force --recursive --remote
+          git submodule update --init --recursive && git -C KernelSU-Next fetch --tags && git -C KernelSU-Next checkout v1.0.9
       - name: Build for d2s
         run: (sudo apt-get install -y libxml2 || sudo apt-get install -y libxml2-16 || true) && LIBXML=$(find /usr/lib /lib -name libxml2.so.* 2>/dev/null | head -n 1) && sudo ln -sf $LIBXML /usr/lib/x86_64-linux-gnu/libxml2.so.2 && sudo ldconfig && ./workflows.sh -m d2s -k Y -r N
       - name: Upload artifact
