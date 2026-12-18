@@ -471,7 +471,7 @@ static void fvmap_copy_from_sram(void __iomem *map_base, void __iomem *sram_base
 		}
 
 		for (j = 0; j < fvmap_header[i].num_of_lv; j++) {
-			if (old->table[j].rate == 2730000) { old->table[j].rate = 2912000; old->table[j].volt += 50000; } if (old->table[j].rate == 754000) { old->table[j].rate = 800000; old->table[j].volt += 50000; } new->table[j].rate = old->table[j].rate;
+			if (old->table[j].rate == 2730000) { old->table[j].rate = 2912000; old->table[j].volt += 50000; } new->table[j].rate = old->table[j].rate;
 			new->table[j].volt = old->table[j].volt;
 			pr_info("  lv : [%7d], volt = %d uV (%d %%) \n",
 				new->table[j].rate, new->table[j].volt,
