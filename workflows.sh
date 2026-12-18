@@ -242,7 +242,7 @@ if [ -z "$RECOVERY" ]; then
 
     pushd build/out/$MODEL/zip > /dev/null
 
-    zip -r ../krnlbymolodenec2.91ghz-"$MODEL".zip .
+    zip -r ../krnlbymolodenec3ghz-"$MODEL".zip .
     popd > /dev/null
 fi
 

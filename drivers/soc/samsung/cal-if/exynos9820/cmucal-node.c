@@ -90,7 +90,7 @@ struct cmucal_pll_table pll_cpucl1_rate_table[] = {
 };
 
 struct cmucal_pll_table pll_cpucl2_rate_table[] = {
-	PLL_RATE_MPS(2912000000, 896, 1, 3),
+	PLL_RATE_MPS(3003000000, 924, 1, 3),
 	PLL_RATE_MPS(2224857088, 599, 7, 0),
 	PLL_RATE_MPS(1834857088, 494, 7, 0),
 	PLL_RATE_MPS(1100000000, 550, 13, 0),

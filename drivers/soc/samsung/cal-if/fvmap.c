@@ -471,7 +471,7 @@ static void fvmap_copy_from_sram(void __iomem *map_base, void __iomem *sram_base
 		}
 
 		for (j = 0; j < fvmap_header[i].num_of_lv; j++) {
-			if (old->table[j].rate == 2730000) { old->table[j].rate = 2912000; old->table[j].volt += 50000; } new->table[j].rate = old->table[j].rate;
+			if (old->table[j].rate == 2730000) { old->table[j].rate = 3003000; old->table[j].volt += 87500; } new->table[j].rate = old->table[j].rate;
 			new->table[j].volt = old->table[j].volt;
 			pr_info("  lv : [%7d], volt = %d uV (%d %%) \n",
 				new->table[j].rate, new->table[j].volt,
@@ -483,7 +483,7 @@ static void fvmap_copy_from_sram(void __iomem *map_base, void __iomem *sram_base
 		for (j = 0; j < fvmap_header[i].num_of_lv; j++) {
 			for (k = 0; k < fvmap_header[i].num_of_members; k++) {
 				param_idx = fvmap_header[i].num_of_members * j + k;
-				if (new->table[j].rate == 2912000 && k == 0) { old_param->val[param_idx] = (old_param->val[param_idx] & ~(0x3FF << 16)) | (896 << 16); } new_param->val[param_idx] = old_param->val[param_idx];
+				if (new->table[j].rate == 3003000 && k == 0) { old_param->val[param_idx] = (old_param->val[param_idx] & ~(0x3FF << 16)) | (924 << 16); } new_param->val[param_idx] = old_param->val[param_idx];
 				if (vclk->lut[j].params[k] != new_param->val[param_idx]) {
 					vclk->lut[j].params[k] = new_param->val[param_idx];
 					pr_info("Mis-match %s[%d][%d] : %d %d\n",

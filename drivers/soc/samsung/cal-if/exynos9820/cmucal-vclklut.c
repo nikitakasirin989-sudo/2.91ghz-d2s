@@ -46,7 +46,7 @@ unsigned int vdd_cam_uud_lut_params[] = {
 	600000, 11, 1, 1, 1, 1, 1, 1, 0, 3, 6, 7, 1,
 };
 unsigned int vdd_cheetah_sod_lut_params[] = {
-	2912000, 1,
+	3003000, 1,
 };
 unsigned int vdd_cheetah_od_lut_params[] = {
 	2224857, 0,

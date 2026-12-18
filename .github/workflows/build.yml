@@ -46,7 +46,7 @@ jobs:
       - name: Upload artifact
         uses: actions/upload-artifact@v4
         with:
-          name: krnlbymolodenec2.91ghz-d1
+          name: krnlbymolodenec3ghz-d1
           path: build/out/d1/zip
 
   build_d1xks:
@@ -66,7 +66,7 @@ jobs:
       - name: Upload artifact
         uses: actions/upload-artifact@v4
         with:
-          name: krnlbymolodenec2.91ghz-d1xks
+          name: krnlbymolodenec3ghz-d1xks
           path: build/out/d1xks/zip
 
   build_d2s:
@@ -87,7 +87,7 @@ jobs:
       - name: Upload artifact
         uses: actions/upload-artifact@v4
         with:
-          name: krnlbymolodenec2.91ghz-d2s
+          name: krnlbymolodenec3ghz-d2s
           path: build/out/d2s/zip
 
   build_d2x:
@@ -107,7 +107,7 @@ jobs:
       - name: Upload artifact
         uses: actions/upload-artifact@v4
         with:
-          name: krnlbymolodenec2.91ghz-d2x
+          name: krnlbymolodenec3ghz-d2x
           path: build/out/d2x/zip
 
   build_d2xks:
@@ -127,5 +127,5 @@ jobs:
       - name: Upload artifact
         uses: actions/upload-artifact@v4
         with:
-          name: krnlbymolodenec2.91ghz-d2xks
+          name: krnlbymolodenec3ghz-d2xks
           path: build/out/d2xks/zip
